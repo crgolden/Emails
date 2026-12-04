@@ -41,7 +41,7 @@
     <PackageReference Include="Npgsql" Version="10.0.3" />
     <PackageReference Include="Npgsql.OpenTelemetry" Version="10.0.3" />
     <PackageReference Include="OpenAI" Version="2.15.0" />
-    <PackageReference Include="Resend" Version="0.26.0" />
+    <PackageReference Include="Resend" Version="0.29.0" />
     <PackageReference Include="Shared" Version="2.0.0" />
     <PackageReference Include="SonarAnalyzer.CSharp" Version="10.36.0.15337">
       <PrivateAssets>all</PrivateAssets>
