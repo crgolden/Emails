@@ -4,7 +4,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    open-pull-requests-limit: 10
     groups:
       opentelemetry:
         patterns:
           - "OpenTelemetry*"
+      patch-and-minor:
+        update-types:
+          - "minor"
+          - "patch"
