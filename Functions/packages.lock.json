@@ -254,9 +254,9 @@
       },
       "Resend": {
         "type": "Direct",
-        "requested": "[0.26.0, )",
-        "resolved": "0.26.0",
-        "contentHash": "s3Pmf2cC6ju6MfG0yU7mnkIY5x1juXy5v/efAHxXnlS3SZR6LgZ/I6ICM4Kncl06CyLZUaMTlqo8Ql+9sE+QcA=="
+        "requested": "[0.29.0, )",
+        "resolved": "0.29.0",
+        "contentHash": "jeIa1ocM+C0ZcMhB/NIZ4I5eJF3JPKkt59eajCkuDKllWUoChmGEmlk2OreSiLcd/yxwIUt0XcVIknFmJxeAfw=="
       },
       "Serilog.Enrichers.Environment": {
         "type": "Direct",
